@@ -30,5 +30,5 @@ Aqui você encontrará projetos acadêmicos e pessoais desenvolvidos durante min
 
 📫 Contato:
 
-- LinkedIn: [](www.linkedin.com/in/gabrielle-rodrigues-0264353a9)
+- LinkedIn: [www.linkedin.com/in/gabrielle-rodrigues-0264353a9](www.linkedin.com/in/gabrielle-rodrigues-0264353a9)
 
