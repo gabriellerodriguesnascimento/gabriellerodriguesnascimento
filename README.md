@@ -1,16 +1,34 @@
-## Hi there 👋
+Olá!
+Eu sou a Gabrielle! 👋
 
-<!--
-**gabriellerodriguesnascimento/gabriellerodriguesnascimento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do 2º ano do curso técnico em Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+💻 Tenho interesse em programação, tecnologia e desenvolvimento de software. Estou sempre buscando aprender novas ferramentas e aprimorar minhas habilidades por meio de projetos práticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Tecnologias e ferramentas:
+
+- Python
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Node.js
+- SQL
+- SQLite
+- Git e GitHub
+
+📚 Atualmente estudando:
+
+- Programação Orientada a Objetos (POO)
+- Desenvolvimento Web
+- Banco de Dados
+- Estruturação e desenvolvimento de aplicações
+
+💻 Projetos
+
+Aqui você encontrará projetos acadêmicos e pessoais desenvolvidos durante minha jornada de aprendizado em programação.:
+
+📫 Contato:
+
+- LinkedIn: [](www.linkedin.com/in/gabrielle-rodrigues-0264353a9)
+
